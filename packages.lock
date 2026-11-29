@@ -69,10 +69,10 @@ f2fs-tools 1.17.0-1
 fatresize 1.1.0-2
 fcft 3.3.3-1
 fcitx5 5.1.24-1
-fcitx5-configtool 5.1.16-3
-fcitx5-gtk 5.1.7-1
-fcitx5-qt 5.1.16-3
-fcitx5-rime 5.1.16-1
+fcitx5-configtool 5.1.17-1
+fcitx5-gtk 5.1.8-1
+fcitx5-qt 5.1.17-1
+fcitx5-rime 5.1.17-1
 fftw 3.3.11-1
 file 5.48-1
 filesystem 2025.10.12-1
@@ -387,7 +387,7 @@ nss 3.134-1
 ntfs-3g 2026.9.28-1
 ntfsprogs 2026.9.28-1
 numactl 2.0.19-1
-nvme-cli 3.2-2
+nvme-cli 3.3-1
 openbox 3.6.1-14
 opencc 1.4.2-1
 opencode 2.4.2-1
@@ -465,7 +465,7 @@ sddm 0.21.0-7
 seatd 0.9.3-1
 sed 4.10-2
 serd 0.32.10-1
-shadow 4.20.0.arch1-1
+shadow 4.20.4.arch1-1
 shared-mime-info 2.5.1-2
 slang 2.3.3-4
 slurp 1.5.0-2
