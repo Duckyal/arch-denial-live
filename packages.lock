@@ -14,10 +14,10 @@ alsa-utils 1.2.16-1
 amd-ucode 20261124-1
 arch-install-scripts 32-1
 archinstall 4.5-1
-archlinux-keyring 20260909-1
+archlinux-keyring 20261204-1
 at-spi2-core 2.62.2-1
 attr 2.6.0-1
-audit 4.2.1-1
+audit 4.2.2-1
 avahi 1:0.9rc5-2
 base 3-3
 bash 5.3.20-1
@@ -30,7 +30,7 @@ btrfs-progs 7.3-1
 bubblewrap 0.13.1-1
 bzip2 1.0.8-6
 ca-certificates 20240618-1
-ca-certificates-mozilla 3.134-1
+ca-certificates-mozilla 3.135-1
 ca-certificates-utils 20240618-1
 cairo 1.18.6-1
 capnproto 1.5.0-2
@@ -210,7 +210,7 @@ libevdev 1.14.0-1
 libevent 2.1.13-3
 libexif 0.6.26-1
 libfdk-aac 3.0.0-1
-libffi 3.8.2-1
+libffi 3.8.3-1
 libfido2 1.17.0-2
 libfontenc 1.1.10-1
 libfreeaptx 0.2.2-1
@@ -383,7 +383,7 @@ networkmanager 1.58.1-3
 nftables 1:1.1.7-3
 npth 1.8-1
 nspr 4.41-1
-nss 3.134-1
+nss 3.135-1
 ntfs-3g 2026.11.30-1
 ntfsprogs 2026.11.30-1
 numactl 2.0.19-1
@@ -543,7 +543,7 @@ xorg-xwayland 24.1.15-1
 xorgproto 2026.1-1
 xterm 413-1
 xxhash 0.8.4-1
-xz 5.8.4-1
+xz 5.8.5-1
 yaml-cpp 0.9.0-1
 yoga 3.2.2-1
 zenity 4.2.2-1
