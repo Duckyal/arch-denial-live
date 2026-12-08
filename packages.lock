@@ -390,7 +390,7 @@ numactl 2.0.19-1
 nvme-cli 3.3-1
 openbox 3.6.1-14
 opencc 1.4.2-1
-opencode 2.4.5-1
+opencode 2.4.6-2
 openssh 10.6p2-1
 openssl 4.1.1-1
 openssl-3 3.5.10-1
@@ -541,7 +541,7 @@ xorg-xkbcomp 1.5.0-1
 xorg-xprop 1.2.8-1
 xorg-xwayland 24.1.15-1
 xorgproto 2026.1-1
-xterm 413-1
+xterm 414-1
 xxhash 0.8.4-1
 xz 5.8.5-1
 yaml-cpp 0.9.0-1
