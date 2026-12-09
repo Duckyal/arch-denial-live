@@ -40,7 +40,7 @@ cryptsetup 2.8.9-1
 curl 8.23.0-2
 dav1d 1.5.5-1
 db5.3 5.3.28-7
-dbus 1.16.4-1
+dbus 1.16.6-1
 dbus-broker 37-3
 dbus-broker-units 37-3
 dbus-units 37-3
@@ -99,7 +99,7 @@ giflib 6.1.3-2
 git 2.56.1-1
 glib-networking 1:2.90.1-1
 glib2 2.90.2-1
-glibc 2.44+r78+gfcfb867c58ab-1
+glibc 2.44+r95+ga19add984c22-1
 glycin 2.2.6-2
 gmp 6.3.0-3
 gnome-keyring 1:51.1-1
