@@ -217,7 +217,7 @@ libfreeaptx 0.2.2-1
 libgcc 16.2.1+r23+gd564253eb6c8-1
 libgcrypt 1.12.5-1
 libgfortran 16.2.1+r23+gd564253eb6c8-1
-libglvnd 1.7.0-3
+libglvnd 1.7.1-1
 libgomp 16.2.1+r23+gd564253eb6c8-1
 libgpg-error 1.62-1
 libgtop 2.41.5-1
@@ -351,7 +351,7 @@ linux-firmware-other 20261124-1
 linux-firmware-radeon 20261124-1
 linux-firmware-realtek 20261124-1
 linux-firmware-whence 20261124-1
-llvm-libs 23.1.5-1
+llvm-libs 23.1.7-1
 lm_sensors 1:3.6.2-1
 lmdb 0.9.35-1
 lsof 4.99.7-1
