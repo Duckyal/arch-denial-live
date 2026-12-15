@@ -120,9 +120,9 @@ grub 2:2.16-1
 gsettings-desktop-schemas 51.0-1
 gsettings-system-schemas 51.0-1
 gssdp 1.6.6-1
-gst-plugins-bad-libs 1.28.9-3
-gst-plugins-base-libs 1.28.9-3
-gstreamer 1.28.9-3
+gst-plugins-bad-libs 1.28.10-2
+gst-plugins-base-libs 1.28.10-2
+gstreamer 1.28.10-2
 gtest 1.18.0-1
 gtk-update-icon-cache 1:4.24.2-1
 gtk3 1:3.24.52-2
@@ -228,7 +228,7 @@ libidn2 2.3.8-1
 libimobiledevice 1.4.0-3
 libimobiledevice-glue 1.3.2-1
 libinih 62-2
-libinput 1.32.0-2
+libinput 1.33.0-1
 libjpeg-turbo 3.2.1-1
 libjxl 0.13.0-1
 libksba 1.8.1-1
@@ -279,7 +279,7 @@ libsecret 0.21.8.2-1
 libsm 1.2.6-1
 libsndfile 1.2.2-4
 libsodium 1.0.22-1
-libsoup3 3.8.1-1
+libsoup3 3.8.2-1
 libssh2 1.11.1-8
 libstdc++ 16.2.1+r23+gd564253eb6c8-1
 libstemmer 3.2.1-1
@@ -365,7 +365,7 @@ md4c 0.6.0-2
 mdadm 4.6-2
 memtest86+ 9.10-1
 memtest86+-efi 9.10-1
-mesa 1:26.3.1-3
+mesa 1:26.3.2-1
 ministream 0.99.1-1
 mkinitcpio 42.2-1
 mkinitcpio-archiso 73-1
@@ -407,10 +407,10 @@ pango 1:1.59.0-1
 parted 3.8-1
 pciutils 3.15.0-1
 pcre 8.45-5
-pcre2 10.49-1
+pcre2 10.50-1
 pcsclite 2.5.5-1
 perl 5.44.0-1
-perl-error 0.17031-1
+perl-error 0.17032-1
 perl-mailtools 2.22-3
 perl-timedate 2.38-1
 pinentry 1.3.3-1
@@ -434,7 +434,7 @@ python-linkify-it-py 2.2.0-1
 python-markdown-it-py 4.2.0-1
 python-mdit_py_plugins 0.7.0-1
 python-mdurl 0.1.2-9
-python-platformdirs 4.14.10-1
+python-platformdirs 4.15.1-1
 python-pycparser 3.12-1
 python-pydantic 2.14.4-1
 python-pydantic-core 3:2.50.5-1
