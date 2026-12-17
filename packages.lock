@@ -317,7 +317,7 @@ libxcvt 0.1.3-1
 libxdamage 1.1.7-1
 libxdmcp 1.1.5-2
 libxext 1.3.7-1
-libxfce4ui 4.20.2-1
+libxfce4ui 4.20.3-1
 libxfce4util 4.20.1-1
 libxfixes 6.0.2-1
 libxfont2 2.0.10-1
@@ -474,7 +474,7 @@ snappy 1.3.1-1
 sord 0.16.22-1
 spandsp 3.1.2-1
 spdlog 1.17.0-2
-spirv-tools 1:1.4.363.0-1
+spirv-tools 1:1.4.370.0-1
 sqlite 3.55.0-1
 sratom 0.6.22-1
 startup-notification 0.12-9
@@ -504,7 +504,7 @@ util-linux 2.42.4-1
 util-linux-libs 2.42.4-1
 vmaf 3.2.1-1
 volume_key 0.3.12-12
-vulkan-icd-loader 1.4.363.0-1
+vulkan-icd-loader 1.4.370.0-1
 wayland 1.26.0-1
 webrtc-audio-processing-1 1.3-6
 wget 1.25.0-6
