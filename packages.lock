@@ -420,7 +420,7 @@ pipewire-audio 1:1.6.12-1
 pipewire-pulse 1:1.6.12-1
 pipewire-session-manager 1:1.6.12-1
 pixman 0.46.4-1
-polkit 128-1
+polkit 128-2
 popt 1.19-2
 power-profiles-daemon 0.30-1
 procps-ng 4.0.8-1
