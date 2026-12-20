@@ -158,7 +158,7 @@ kdbusaddons 6.33.0-1
 keyutils 1.6.3-4
 kitemviews 6.33.0-1
 kmod 34.4-1
-krb5 1.22.4-1
+krb5 1.22.5-1
 kwidgetsaddons 6.33.0-1
 kwindowsystem 6.33.0-1
 lame 4.0-1
@@ -246,8 +246,8 @@ libnewt 0.52.25-2
 libnfnetlink 1.0.2-2
 libnftnl 1.3.2-1
 libnghttp2 1.71.0-1
-libnghttp3 1.19.0-1
-libngtcp2 1.26.0-2
+libnghttp3 1.20.0-1
+libngtcp2 1.27.0-1
 libnice 0.1.24-1
 libnl 3.12.0-1
 libnm 1.58.1-3
@@ -479,13 +479,13 @@ startup-notification 0.12-9
 strace 7.3-1
 sudo 1.9.17.p2-7
 syslinux 6.04.pre3.r3.g05ac953c-5
-systemd 262.2-1
-systemd-libs 262.2-1
-systemd-sysvcompat 262.2-1
+systemd 262.3-1
+systemd-libs 262.3-1
+systemd-sysvcompat 262.3-1
 tar 1.35-5
 terminus-font 4.49.1-8
 testdisk 7.2-6
-thin-provisioning-tools 1.3.4-1
+thin-provisioning-tools 1.3.5-1
 thunar 4.20.11-1
 tinysparql 3.12.0-1
 tmux 3.8_a-1
