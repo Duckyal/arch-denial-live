@@ -364,7 +364,7 @@ md4c 0.6.0-2
 mdadm 4.6-2
 memtest86+ 9.10-1
 memtest86+-efi 9.10-1
-mesa 1:26.3.2-2
+mesa 1:26.3.3-1
 ministream 0.99.1-1
 mkinitcpio 42.2-1
 mkinitcpio-archiso 73-1
