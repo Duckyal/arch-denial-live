@@ -95,7 +95,7 @@ gdbm 1.26-2
 gdk-pixbuf2 2.44.8-1
 gettext 1.0-2
 giflib 6.1.3-2
-git 2.56.1-1
+git 2.98.0-1
 glib-networking 1:2.90.1-1
 glib2 2.90.2-1
 glibc 2.44+r95+ga19add984c22-1
@@ -400,7 +400,7 @@ p11-kit 0.26.6-1
 pacman 7.1.0.r9.g54d9411-4
 pacman-contrib 1.13.1-1
 pacman-mirrorlist 20260610-1
-pam 1.7.3-1
+pam 1.7.4-1
 pambase 20260616-1
 pango 1:1.59.0-1
 parted 3.8-1
@@ -527,7 +527,7 @@ xdg-desktop-portal-wlr 0.8.4-1
 xdg-utils 1.2.1-2
 xf86-input-libinput 1.5.0-3
 xfconf 4.20.0-2
-xfsprogs 7.2.1-1
+xfsprogs 7.3.0-1
 xkeyboard-config 2.49-1
 xorg-fonts-encodings 1.1.0-2
 xorg-server 26.1.0-4
