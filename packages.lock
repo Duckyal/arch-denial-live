@@ -38,7 +38,7 @@ chntpw 140201-5
 coreutils 9.12-3
 cryptsetup 2.8.9-1
 curl 8.24.0-1
-dav1d 1.5.5-1
+dav1d 1.6.0-1
 db5.3 5.3.28-7
 dbus 1.16.6-1
 dbus-broker 37-3
