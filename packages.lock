@@ -97,7 +97,7 @@ giflib 6.1.3-2
 git 2.98.0-1
 glib-networking 1:2.90.1-1
 glib2 2.90.3-1
-glibc 2.44+r95+ga19add984c22-1
+glibc 2.44+r118+gac9a357efef1-1
 glycin 2.2.6-2
 gmp 6.3.0-3
 gnome-keyring 1:51.1-1
@@ -365,7 +365,7 @@ mpdecimal 4.0.1-3
 mpfr 4.2.2-1
 mpg123 1.34.1-1
 mtdev 1.1.7-1
-mtools 1:4.0.50-1
+mtools 1:4.0.51-1
 nano 9.4-1
 ncurses 6.6-2
 nettle 4.0-1
@@ -480,7 +480,7 @@ testdisk 7.2-6
 thin-provisioning-tools 1.3.5-1
 thunar 4.20.11-1
 tinysparql 3.12.0-1
-tmux 3.8_a-1
+tmux 3.8_b-1
 tpm2-tss 4.2.2s-2
 tree 2.3.2-1
 tslib 1.24-1
